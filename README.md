@@ -36,6 +36,6 @@ Website desenvolvido de forma colaborativa para a empresa fictícia "Instituto A
 
 <div align="center">
 
-**"Quanto mais estudo, mais sinto que minha mente nisso é insaciável."** - Ada Lovelace
+**"The more I study, the more insatiable do I feel my mind to be."** - Ada Lovelace
 
 </div>
